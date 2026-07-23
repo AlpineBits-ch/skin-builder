@@ -66,3 +66,24 @@ button{
     cursor:pointer;
     font-size:15px;
 }
+#warning {
+    margin:15px 0;
+    padding:10px;
+    border-radius:6px;
+    text-align:center;
+    font-weight:bold;
+}
+
+.hidden {
+    display:none;
+}
+
+.warn {
+    display:block;
+    background:#594b1c;
+}
+
+.danger {
+    display:block;
+    background:#5a2020;
+}
