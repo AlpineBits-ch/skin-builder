@@ -181,32 +181,14 @@ function checkSaturationBudget(){
     const copy=document.getElementById("copy");
 
 
-    //
-    // HARD LIMIT
-    //
-    if(highSaturation >= 6){
 
-        warning.innerHTML =
-            "This skin has to high saturation and cannot be exported.";
-
-        warning.className="danger";
-
-
-        output.value="";
-        output.style.display="none";
-
-        copy.disabled=true;
-
-
-        return false;
-    }
 
 
 
     //
     // SOFT WARNING
     //
-    if(highSaturation >= 4){
+    if(highSaturation >= 3.5){
 
         warning.innerHTML =
             "This skin appears to have a high saturation, you can apply but it might get flagged for review and be removed.";
