@@ -251,7 +251,7 @@ function updateExport(){
     if(allowed){
 
         document.getElementById("output").value =
-            "!skin import " + parts.join(" ");
+            "!skin create " + parts.join(" ");
 
     }
     else{
